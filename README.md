@@ -5,7 +5,13 @@
 [![Issues](https://img.shields.io/github/issues/KostasSliazas/project-kitten)](https://github.com/KostasSliazas/project-kitten/issues)
 [![Last Commit](https://img.shields.io/github/last-commit/KostasSliazas/project-kitten)](https://github.com/KostasSliazas/project-kitten/commits)
 
-The weirdest Project for kittens, Creators and even aliens (web-browser default page).
+**The weirdest project for kittens, creators, and even aliens (a web browser homepage).**
+
+This is my last project, and I hope you'll find it useful.
+
+The PRO version will be available only directly from me or as a ZIP archive, in exchange for an infinite amount of gratitude. :)
+
+It was designed primarily for local use, and that was the original idea.
 
 ## Table of Contents
 
